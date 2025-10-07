@@ -1,0 +1,38 @@
+=== TPGNN EXPERIMENT RESULTS SUMMARY ===
+Experiment Time: 2025-10-08T00:20:09.434088
+Seeds Used: [42]
+
+=== HARDWARE INFORMATION ===
+CPU: 12 cores, 16 threads
+GPU: None
+RAM: 15.75 GB
+
+=== PERFORMANCE METRICS ===
+MRR: 0.4774 ± 0.0000
+HITS@10: 0.5134 ± 0.0000
+HITS@20: 0.5256 ± 0.0000
+HITS@50: 0.5560 ± 0.0000
+pr_auc: 0.2660 ± 0.0000
+
+=== Top-K Recall ===
+R@1: 0.4464 ± 0.0000
+R@5: 0.5058 ± 0.0000
+R@10: 0.5134 ± 0.0000
+R@20: 0.5256 ± 0.0000
+R@50: 0.5560 ± 0.0000
+R@100: 0.5943 ± 0.0000
+
+=== RESOURCE USAGE ===
+Batch Size: 256
+Negative Samples: 30
+
+=== DETAILED RESULTS ===
+
+Seed 42 Results:
+  MRR: 0.4774
+  HITS@10: 0.5134
+  HITS@20: 0.5256
+  HITS@50: 0.5560
+  PR-AUC: 0.2660
+  Runtime: 1952.54 seconds
+  Peak Memory: 0.89 GB

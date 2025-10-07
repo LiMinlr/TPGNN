@@ -1,0 +1,440 @@
+2025-10-07 23:46:41 - === TPGNN EXPERIMENT STARTED ===
+2025-10-07 23:46:41 - === HARDWARE INFORMATION ===
+2025-10-07 23:46:41 - CPU: 12 cores, 16 threads
+2025-10-07 23:46:41 - GPU: None
+2025-10-07 23:46:41 - RAM: 15.75 GB
+2025-10-07 23:46:41 - === MODEL CONFIGURATION ===
+2025-10-07 23:46:41 -   data_path: Dataset/UCI.txt
+2025-10-07 23:46:41 -   train_ratio: 0.8
+2025-10-07 23:46:41 -   val_ratio: 0.1
+2025-10-07 23:46:41 -   embedding_dim: 128
+2025-10-07 23:46:41 -   memory_dim: 128
+2025-10-07 23:46:41 -   num_layers: 2
+2025-10-07 23:46:41 -   num_heads: 4
+2025-10-07 23:46:41 -   time_dim: 128
+2025-10-07 23:46:41 -   max_position: 5000
+2025-10-07 23:46:41 -   batch_size: 256
+2025-10-07 23:46:41 -   num_negatives: 30
+2025-10-07 23:46:41 -   lr: 0.001
+2025-10-07 23:46:41 -   epochs: 30
+2025-10-07 23:46:41 -   dropout: 0.4
+2025-10-07 23:46:41 -   weight_decay: 0.001
+2025-10-07 23:46:41 -   grad_clip: 5.0
+2025-10-07 23:46:41 -   layer_smoothing_alpha: 0.9
+2025-10-07 23:46:41 -   layer_smoothing_depth: 2
+2025-10-07 23:46:41 -   position_encode: True
+2025-10-07 23:46:41 -   time_position_fusion: hierarchical
+2025-10-07 23:46:41 -   position_decay: True
+2025-10-07 23:46:41 -   relative_position: True
+2025-10-07 23:46:41 -   position_importance: True
+2025-10-07 23:46:41 -   adaptive_learning_rate: True
+2025-10-07 23:46:41 -   layer_norm_eps: 1e-05
+2025-10-07 23:46:41 -   use_residual: True
+2025-10-07 23:46:41 -   time_aware_attention: False
+2025-10-07 23:46:41 -   neighbor_dropout: 0.2
+2025-10-07 23:46:41 -   ablation_no_layer_smoothing: False
+2025-10-07 23:46:41 -   ablation_no_time: False
+2025-10-07 23:46:41 -   top_k_values: [1, 5, 10, 20, 50, 100]
+2025-10-07 23:46:41 - 
+=== TRAINING WITH SEED 42 ===
+2025-10-07 23:46:41 - === OPTIMIZATION CONFIGURATION (Seed: 42) ===
+2025-10-07 23:46:41 - Device: cpu
+2025-10-07 23:46:41 - Total Nodes: 1899
+2025-10-07 23:46:41 - Training Edges: 47868, Validation Edges: 5983, Test Edges: 5984
+2025-10-07 23:46:41 - Position Encoding: Enabled
+2025-10-07 23:46:41 - Position Decay Type: Logarithmic Decay
+2025-10-07 23:46:41 - Time-Aware Attention: Disabled
+2025-10-07 23:46:41 - Neighbor Dropout: 0.2
+2025-10-07 23:46:41 - Residual Connections: Enabled
+2025-10-07 23:46:41 - Adaptive Learning Rate: Enabled
+2025-10-07 23:46:41 - Batch Size: 256
+2025-10-07 23:46:41 - Negative Samples: 30
+2025-10-07 23:46:41 - Epoch 1, Batch 0 - Loss: 1.4216, PosLoss: 0.7153, NegLoss: 0.7063
+2025-10-07 23:46:43 - Epoch 1, Batch 10 - Loss: 1.1863, PosLoss: 0.6554, NegLoss: 0.5309
+2025-10-07 23:46:45 - Epoch 1, Batch 20 - Loss: 1.0310, PosLoss: 0.5847, NegLoss: 0.4463
+2025-10-07 23:46:47 - Epoch 1, Batch 30 - Loss: 0.9608, PosLoss: 0.5505, NegLoss: 0.4103
+2025-10-07 23:46:49 - Epoch 1, Batch 40 - Loss: 0.9600, PosLoss: 0.5436, NegLoss: 0.4164
+2025-10-07 23:46:51 - Epoch 1, Batch 50 - Loss: 1.0129, PosLoss: 0.5789, NegLoss: 0.4340
+2025-10-07 23:46:53 - Epoch 1, Batch 60 - Loss: 0.9345, PosLoss: 0.4968, NegLoss: 0.4378
+2025-10-07 23:46:55 - Epoch 1, Batch 70 - Loss: 0.9683, PosLoss: 0.5255, NegLoss: 0.4428
+2025-10-07 23:46:57 - Epoch 1, Batch 80 - Loss: 0.9727, PosLoss: 0.5216, NegLoss: 0.4511
+2025-10-07 23:46:59 - Epoch 1, Batch 90 - Loss: 0.9409, PosLoss: 0.5056, NegLoss: 0.4353
+2025-10-07 23:47:01 - Epoch 1, Batch 100 - Loss: 0.9920, PosLoss: 0.5401, NegLoss: 0.4519
+2025-10-07 23:47:03 - Epoch 1, Batch 110 - Loss: 0.9307, PosLoss: 0.4859, NegLoss: 0.4448
+2025-10-07 23:47:05 - Epoch 1, Batch 120 - Loss: 0.9815, PosLoss: 0.5152, NegLoss: 0.4663
+2025-10-07 23:47:07 - Epoch 1, Batch 130 - Loss: 0.8641, PosLoss: 0.4134, NegLoss: 0.4507
+2025-10-07 23:47:09 - Epoch 1, Batch 140 - Loss: 0.9663, PosLoss: 0.5196, NegLoss: 0.4467
+2025-10-07 23:47:11 - Epoch 1, Batch 150 - Loss: 0.9114, PosLoss: 0.4559, NegLoss: 0.4555
+2025-10-07 23:47:13 - Epoch 1, Batch 160 - Loss: 0.8994, PosLoss: 0.4398, NegLoss: 0.4596
+2025-10-07 23:47:15 - Epoch 1, Batch 170 - Loss: 0.8878, PosLoss: 0.4367, NegLoss: 0.4511
+2025-10-07 23:47:17 - Epoch 1, Batch 180 - Loss: 0.9142, PosLoss: 0.4751, NegLoss: 0.4390
+2025-10-07 23:48:00 - Epoch 1 | Loss: 0.9689 | Val MRR: 0.0134 | HITS@10: 0.0227 | HITS@50: 0.1081
+2025-10-07 23:48:00 - Model improved, current best validation MRR: 0.0134, model saved to: best_model_seed_42.pth
+2025-10-07 23:48:00 - Epoch 2, Batch 0 - Loss: 0.9215, PosLoss: 0.4768, NegLoss: 0.4447
+2025-10-07 23:48:02 - Epoch 2, Batch 10 - Loss: 0.8515, PosLoss: 0.4122, NegLoss: 0.4393
+2025-10-07 23:48:04 - Epoch 2, Batch 20 - Loss: 0.8556, PosLoss: 0.4240, NegLoss: 0.4317
+2025-10-07 23:48:06 - Epoch 2, Batch 30 - Loss: 0.8345, PosLoss: 0.4123, NegLoss: 0.4223
+2025-10-07 23:48:08 - Epoch 2, Batch 40 - Loss: 0.8467, PosLoss: 0.4121, NegLoss: 0.4346
+2025-10-07 23:48:10 - Epoch 2, Batch 50 - Loss: 0.7985, PosLoss: 0.3856, NegLoss: 0.4129
+2025-10-07 23:48:12 - Epoch 2, Batch 60 - Loss: 0.8398, PosLoss: 0.4367, NegLoss: 0.4032
+2025-10-07 23:48:14 - Epoch 2, Batch 70 - Loss: 0.7648, PosLoss: 0.3592, NegLoss: 0.4056
+2025-10-07 23:48:16 - Epoch 2, Batch 80 - Loss: 0.8348, PosLoss: 0.4246, NegLoss: 0.4102
+2025-10-07 23:48:18 - Epoch 2, Batch 90 - Loss: 0.7387, PosLoss: 0.3283, NegLoss: 0.4105
+2025-10-07 23:48:20 - Epoch 2, Batch 100 - Loss: 0.7167, PosLoss: 0.3198, NegLoss: 0.3970
+2025-10-07 23:48:22 - Epoch 2, Batch 110 - Loss: 0.7090, PosLoss: 0.3239, NegLoss: 0.3851
+2025-10-07 23:48:24 - Epoch 2, Batch 120 - Loss: 0.7864, PosLoss: 0.3925, NegLoss: 0.3939
+2025-10-07 23:48:26 - Epoch 2, Batch 130 - Loss: 0.7584, PosLoss: 0.3649, NegLoss: 0.3936
+2025-10-07 23:48:28 - Epoch 2, Batch 140 - Loss: 0.7177, PosLoss: 0.3398, NegLoss: 0.3779
+2025-10-07 23:48:30 - Epoch 2, Batch 150 - Loss: 0.6910, PosLoss: 0.3169, NegLoss: 0.3741
+2025-10-07 23:48:32 - Epoch 2, Batch 160 - Loss: 0.7232, PosLoss: 0.3423, NegLoss: 0.3809
+2025-10-07 23:48:34 - Epoch 2, Batch 170 - Loss: 0.6834, PosLoss: 0.3124, NegLoss: 0.3710
+2025-10-07 23:48:36 - Epoch 2, Batch 180 - Loss: 0.7606, PosLoss: 0.3931, NegLoss: 0.3675
+2025-10-07 23:49:17 - Epoch 2 | Loss: 0.7756 | Val MRR: 0.0298 | HITS@10: 0.0513 | HITS@50: 0.1695
+2025-10-07 23:49:17 - Model improved, current best validation MRR: 0.0298, model saved to: best_model_seed_42.pth
+2025-10-07 23:49:18 - Epoch 3, Batch 0 - Loss: 0.7049, PosLoss: 0.3060, NegLoss: 0.3988
+2025-10-07 23:49:19 - Epoch 3, Batch 10 - Loss: 0.6495, PosLoss: 0.3116, NegLoss: 0.3380
+2025-10-07 23:49:21 - Epoch 3, Batch 20 - Loss: 0.6645, PosLoss: 0.3328, NegLoss: 0.3317
+2025-10-07 23:49:23 - Epoch 3, Batch 30 - Loss: 0.6905, PosLoss: 0.3332, NegLoss: 0.3573
+2025-10-07 23:49:25 - Epoch 3, Batch 40 - Loss: 0.6246, PosLoss: 0.2688, NegLoss: 0.3557
+2025-10-07 23:49:27 - Epoch 3, Batch 50 - Loss: 0.6347, PosLoss: 0.3057, NegLoss: 0.3290
+2025-10-07 23:49:29 - Epoch 3, Batch 60 - Loss: 0.6386, PosLoss: 0.3137, NegLoss: 0.3249
+2025-10-07 23:49:31 - Epoch 3, Batch 70 - Loss: 0.6446, PosLoss: 0.2958, NegLoss: 0.3488
+2025-10-07 23:49:33 - Epoch 3, Batch 80 - Loss: 0.5875, PosLoss: 0.2501, NegLoss: 0.3374
+2025-10-07 23:49:35 - Epoch 3, Batch 90 - Loss: 0.5805, PosLoss: 0.2646, NegLoss: 0.3159
+2025-10-07 23:49:37 - Epoch 3, Batch 100 - Loss: 0.5545, PosLoss: 0.2507, NegLoss: 0.3038
+2025-10-07 23:49:39 - Epoch 3, Batch 110 - Loss: 0.5775, PosLoss: 0.2827, NegLoss: 0.2949
+2025-10-07 23:49:41 - Epoch 3, Batch 120 - Loss: 0.5597, PosLoss: 0.2481, NegLoss: 0.3116
+2025-10-07 23:49:43 - Epoch 3, Batch 130 - Loss: 0.5363, PosLoss: 0.2331, NegLoss: 0.3032
+2025-10-07 23:49:45 - Epoch 3, Batch 140 - Loss: 0.5775, PosLoss: 0.2939, NegLoss: 0.2836
+2025-10-07 23:49:47 - Epoch 3, Batch 150 - Loss: 0.5555, PosLoss: 0.2677, NegLoss: 0.2878
+2025-10-07 23:49:49 - Epoch 3, Batch 160 - Loss: 0.5325, PosLoss: 0.2210, NegLoss: 0.3114
+2025-10-07 23:49:51 - Epoch 3, Batch 170 - Loss: 0.5006, PosLoss: 0.2114, NegLoss: 0.2892
+2025-10-07 23:49:53 - Epoch 3, Batch 180 - Loss: 0.5037, PosLoss: 0.2447, NegLoss: 0.2591
+2025-10-07 23:50:35 - Epoch 3 | Loss: 0.5947 | Val MRR: 0.0550 | HITS@10: 0.1023 | HITS@50: 0.2561
+2025-10-07 23:50:35 - Model improved, current best validation MRR: 0.0550, model saved to: best_model_seed_42.pth
+2025-10-07 23:50:35 - Epoch 4, Batch 0 - Loss: 0.5463, PosLoss: 0.2347, NegLoss: 0.3115
+2025-10-07 23:50:37 - Epoch 4, Batch 10 - Loss: 0.4573, PosLoss: 0.2054, NegLoss: 0.2520
+2025-10-07 23:50:39 - Epoch 4, Batch 20 - Loss: 0.4523, PosLoss: 0.1838, NegLoss: 0.2685
+2025-10-07 23:50:41 - Epoch 4, Batch 30 - Loss: 0.4518, PosLoss: 0.1837, NegLoss: 0.2681
+2025-10-07 23:50:43 - Epoch 4, Batch 40 - Loss: 0.4477, PosLoss: 0.1766, NegLoss: 0.2711
+2025-10-07 23:50:45 - Epoch 4, Batch 50 - Loss: 0.4035, PosLoss: 0.1574, NegLoss: 0.2461
+2025-10-07 23:50:47 - Epoch 4, Batch 60 - Loss: 0.4472, PosLoss: 0.1933, NegLoss: 0.2540
+2025-10-07 23:50:49 - Epoch 4, Batch 70 - Loss: 0.4283, PosLoss: 0.1994, NegLoss: 0.2289
+2025-10-07 23:50:51 - Epoch 4, Batch 80 - Loss: 0.4176, PosLoss: 0.1830, NegLoss: 0.2346
+2025-10-07 23:50:53 - Epoch 4, Batch 90 - Loss: 0.4783, PosLoss: 0.2308, NegLoss: 0.2476
+2025-10-07 23:50:55 - Epoch 4, Batch 100 - Loss: 0.4204, PosLoss: 0.1803, NegLoss: 0.2400
+2025-10-07 23:50:58 - Epoch 4, Batch 110 - Loss: 0.4343, PosLoss: 0.1979, NegLoss: 0.2364
+2025-10-07 23:51:00 - Epoch 4, Batch 120 - Loss: 0.3749, PosLoss: 0.1521, NegLoss: 0.2228
+2025-10-07 23:51:02 - Epoch 4, Batch 130 - Loss: 0.4075, PosLoss: 0.1763, NegLoss: 0.2312
+2025-10-07 23:51:04 - Epoch 4, Batch 140 - Loss: 0.4462, PosLoss: 0.2154, NegLoss: 0.2307
+2025-10-07 23:51:07 - Epoch 4, Batch 150 - Loss: 0.4188, PosLoss: 0.2107, NegLoss: 0.2081
+2025-10-07 23:51:09 - Epoch 4, Batch 160 - Loss: 0.3891, PosLoss: 0.1848, NegLoss: 0.2043
+2025-10-07 23:51:12 - Epoch 4, Batch 170 - Loss: 0.3872, PosLoss: 0.1787, NegLoss: 0.2085
+2025-10-07 23:51:14 - Epoch 4, Batch 180 - Loss: 0.3879, PosLoss: 0.1833, NegLoss: 0.2046
+2025-10-07 23:52:10 - Epoch 4 | Loss: 0.4284 | Val MRR: 0.0920 | HITS@10: 0.1783 | HITS@50: 0.3461
+2025-10-07 23:52:10 - Model improved, current best validation MRR: 0.0920, model saved to: best_model_seed_42.pth
+2025-10-07 23:52:11 - Epoch 5, Batch 0 - Loss: 0.4336, PosLoss: 0.1559, NegLoss: 0.2778
+2025-10-07 23:52:13 - Epoch 5, Batch 10 - Loss: 0.3276, PosLoss: 0.1397, NegLoss: 0.1879
+2025-10-07 23:52:15 - Epoch 5, Batch 20 - Loss: 0.3247, PosLoss: 0.1165, NegLoss: 0.2083
+2025-10-07 23:52:17 - Epoch 5, Batch 30 - Loss: 0.2816, PosLoss: 0.1013, NegLoss: 0.1803
+2025-10-07 23:52:19 - Epoch 5, Batch 40 - Loss: 0.3101, PosLoss: 0.1341, NegLoss: 0.1760
+2025-10-07 23:52:22 - Epoch 5, Batch 50 - Loss: 0.2880, PosLoss: 0.1194, NegLoss: 0.1686
+2025-10-07 23:52:24 - Epoch 5, Batch 60 - Loss: 0.3251, PosLoss: 0.1540, NegLoss: 0.1711
+2025-10-07 23:52:26 - Epoch 5, Batch 70 - Loss: 0.2841, PosLoss: 0.1106, NegLoss: 0.1734
+2025-10-07 23:52:28 - Epoch 5, Batch 80 - Loss: 0.2965, PosLoss: 0.1287, NegLoss: 0.1678
+2025-10-07 23:52:31 - Epoch 5, Batch 90 - Loss: 0.2893, PosLoss: 0.1290, NegLoss: 0.1603
+2025-10-07 23:52:33 - Epoch 5, Batch 100 - Loss: 0.2858, PosLoss: 0.1286, NegLoss: 0.1573
+2025-10-07 23:52:35 - Epoch 5, Batch 110 - Loss: 0.2762, PosLoss: 0.1257, NegLoss: 0.1504
+2025-10-07 23:52:37 - Epoch 5, Batch 120 - Loss: 0.2694, PosLoss: 0.1164, NegLoss: 0.1530
+2025-10-07 23:52:39 - Epoch 5, Batch 130 - Loss: 0.2783, PosLoss: 0.1339, NegLoss: 0.1444
+2025-10-07 23:52:41 - Epoch 5, Batch 140 - Loss: 0.2674, PosLoss: 0.1153, NegLoss: 0.1521
+2025-10-07 23:52:44 - Epoch 5, Batch 150 - Loss: 0.2605, PosLoss: 0.1071, NegLoss: 0.1534
+2025-10-07 23:52:46 - Epoch 5, Batch 160 - Loss: 0.2600, PosLoss: 0.1147, NegLoss: 0.1453
+2025-10-07 23:52:48 - Epoch 5, Batch 170 - Loss: 0.2591, PosLoss: 0.1138, NegLoss: 0.1453
+2025-10-07 23:52:50 - Epoch 5, Batch 180 - Loss: 0.2368, PosLoss: 0.0931, NegLoss: 0.1437
+2025-10-07 23:53:32 - Epoch 5 | Loss: 0.2909 | Val MRR: 0.1374 | HITS@10: 0.2181 | HITS@50: 0.3991
+2025-10-07 23:53:32 - Model improved, current best validation MRR: 0.1374, model saved to: best_model_seed_42.pth
+2025-10-07 23:53:32 - Epoch 6, Batch 0 - Loss: 0.2905, PosLoss: 0.1320, NegLoss: 0.1585
+2025-10-07 23:53:35 - Epoch 6, Batch 10 - Loss: 0.2493, PosLoss: 0.1079, NegLoss: 0.1414
+2025-10-07 23:53:37 - Epoch 6, Batch 20 - Loss: 0.2319, PosLoss: 0.1017, NegLoss: 0.1302
+2025-10-07 23:53:39 - Epoch 6, Batch 30 - Loss: 0.2095, PosLoss: 0.0901, NegLoss: 0.1194
+2025-10-07 23:53:41 - Epoch 6, Batch 40 - Loss: 0.2162, PosLoss: 0.0946, NegLoss: 0.1217
+2025-10-07 23:53:43 - Epoch 6, Batch 50 - Loss: 0.2342, PosLoss: 0.1151, NegLoss: 0.1191
+2025-10-07 23:53:45 - Epoch 6, Batch 60 - Loss: 0.1954, PosLoss: 0.0711, NegLoss: 0.1243
+2025-10-07 23:53:47 - Epoch 6, Batch 70 - Loss: 0.2031, PosLoss: 0.0882, NegLoss: 0.1149
+2025-10-07 23:53:50 - Epoch 6, Batch 80 - Loss: 0.1987, PosLoss: 0.0829, NegLoss: 0.1157
+2025-10-07 23:53:52 - Epoch 6, Batch 90 - Loss: 0.1917, PosLoss: 0.0896, NegLoss: 0.1021
+2025-10-07 23:53:54 - Epoch 6, Batch 100 - Loss: 0.1986, PosLoss: 0.0917, NegLoss: 0.1070
+2025-10-07 23:53:56 - Epoch 6, Batch 110 - Loss: 0.1852, PosLoss: 0.0675, NegLoss: 0.1177
+2025-10-07 23:53:59 - Epoch 6, Batch 120 - Loss: 0.1954, PosLoss: 0.0885, NegLoss: 0.1069
+2025-10-07 23:54:01 - Epoch 6, Batch 130 - Loss: 0.1831, PosLoss: 0.0760, NegLoss: 0.1070
+2025-10-07 23:54:03 - Epoch 6, Batch 140 - Loss: 0.2160, PosLoss: 0.1069, NegLoss: 0.1091
+2025-10-07 23:54:05 - Epoch 6, Batch 150 - Loss: 0.2027, PosLoss: 0.0914, NegLoss: 0.1113
+2025-10-07 23:54:07 - Epoch 6, Batch 160 - Loss: 0.2179, PosLoss: 0.1224, NegLoss: 0.0955
+2025-10-07 23:54:09 - Epoch 6, Batch 170 - Loss: 0.1855, PosLoss: 0.0687, NegLoss: 0.1168
+2025-10-07 23:54:12 - Epoch 6, Batch 180 - Loss: 0.1775, PosLoss: 0.0826, NegLoss: 0.0949
+2025-10-07 23:54:54 - Epoch 6 | Loss: 0.2059 | Val MRR: 0.1785 | HITS@10: 0.2696 | HITS@50: 0.4299
+2025-10-07 23:54:54 - Model improved, current best validation MRR: 0.1785, model saved to: best_model_seed_42.pth
+2025-10-07 23:54:54 - Epoch 7, Batch 0 - Loss: 0.1914, PosLoss: 0.0779, NegLoss: 0.1134
+2025-10-07 23:54:56 - Epoch 7, Batch 10 - Loss: 0.1602, PosLoss: 0.0658, NegLoss: 0.0944
+2025-10-07 23:54:58 - Epoch 7, Batch 20 - Loss: 0.1468, PosLoss: 0.0647, NegLoss: 0.0821
+2025-10-07 23:55:01 - Epoch 7, Batch 30 - Loss: 0.1590, PosLoss: 0.0543, NegLoss: 0.1047
+2025-10-07 23:55:03 - Epoch 7, Batch 40 - Loss: 0.1680, PosLoss: 0.0832, NegLoss: 0.0848
+2025-10-07 23:55:05 - Epoch 7, Batch 50 - Loss: 0.1538, PosLoss: 0.0647, NegLoss: 0.0892
+2025-10-07 23:55:07 - Epoch 7, Batch 60 - Loss: 0.1505, PosLoss: 0.0689, NegLoss: 0.0816
+2025-10-07 23:55:09 - Epoch 7, Batch 70 - Loss: 0.1420, PosLoss: 0.0604, NegLoss: 0.0816
+2025-10-07 23:55:11 - Epoch 7, Batch 80 - Loss: 0.1386, PosLoss: 0.0606, NegLoss: 0.0780
+2025-10-07 23:55:13 - Epoch 7, Batch 90 - Loss: 0.1460, PosLoss: 0.0651, NegLoss: 0.0809
+2025-10-07 23:55:16 - Epoch 7, Batch 100 - Loss: 0.1236, PosLoss: 0.0406, NegLoss: 0.0830
+2025-10-07 23:55:18 - Epoch 7, Batch 110 - Loss: 0.1350, PosLoss: 0.0621, NegLoss: 0.0729
+2025-10-07 23:55:20 - Epoch 7, Batch 120 - Loss: 0.1412, PosLoss: 0.0520, NegLoss: 0.0892
+2025-10-07 23:55:22 - Epoch 7, Batch 130 - Loss: 0.1421, PosLoss: 0.0706, NegLoss: 0.0714
+2025-10-07 23:55:24 - Epoch 7, Batch 140 - Loss: 0.1340, PosLoss: 0.0608, NegLoss: 0.0733
+2025-10-07 23:55:27 - Epoch 7, Batch 150 - Loss: 0.1284, PosLoss: 0.0566, NegLoss: 0.0717
+2025-10-07 23:55:29 - Epoch 7, Batch 160 - Loss: 0.1455, PosLoss: 0.0717, NegLoss: 0.0738
+2025-10-07 23:55:31 - Epoch 7, Batch 170 - Loss: 0.1295, PosLoss: 0.0535, NegLoss: 0.0760
+2025-10-07 23:55:33 - Epoch 7, Batch 180 - Loss: 0.1229, PosLoss: 0.0533, NegLoss: 0.0696
+2025-10-07 23:56:20 - Epoch 7 | Loss: 0.1454 | Val MRR: 0.2342 | HITS@10: 0.3386 | HITS@50: 0.4750
+2025-10-07 23:56:20 - Model improved, current best validation MRR: 0.2342, model saved to: best_model_seed_42.pth
+2025-10-07 23:56:20 - Epoch 8, Batch 0 - Loss: 0.1490, PosLoss: 0.0684, NegLoss: 0.0806
+2025-10-07 23:56:22 - Epoch 8, Batch 10 - Loss: 0.1128, PosLoss: 0.0471, NegLoss: 0.0657
+2025-10-07 23:56:24 - Epoch 8, Batch 20 - Loss: 0.1162, PosLoss: 0.0569, NegLoss: 0.0593
+2025-10-07 23:56:26 - Epoch 8, Batch 30 - Loss: 0.0987, PosLoss: 0.0342, NegLoss: 0.0645
+2025-10-07 23:56:29 - Epoch 8, Batch 40 - Loss: 0.1126, PosLoss: 0.0550, NegLoss: 0.0576
+2025-10-07 23:56:31 - Epoch 8, Batch 50 - Loss: 0.1135, PosLoss: 0.0484, NegLoss: 0.0651
+2025-10-07 23:56:33 - Epoch 8, Batch 60 - Loss: 0.1090, PosLoss: 0.0446, NegLoss: 0.0645
+2025-10-07 23:56:35 - Epoch 8, Batch 70 - Loss: 0.1190, PosLoss: 0.0611, NegLoss: 0.0579
+2025-10-07 23:56:37 - Epoch 8, Batch 80 - Loss: 0.1269, PosLoss: 0.0641, NegLoss: 0.0628
+2025-10-07 23:56:39 - Epoch 8, Batch 90 - Loss: 0.0945, PosLoss: 0.0281, NegLoss: 0.0664
+2025-10-07 23:56:42 - Epoch 8, Batch 100 - Loss: 0.0941, PosLoss: 0.0367, NegLoss: 0.0574
+2025-10-07 23:56:44 - Epoch 8, Batch 110 - Loss: 0.1237, PosLoss: 0.0645, NegLoss: 0.0592
+2025-10-07 23:56:46 - Epoch 8, Batch 120 - Loss: 0.0990, PosLoss: 0.0361, NegLoss: 0.0630
+2025-10-07 23:56:48 - Epoch 8, Batch 130 - Loss: 0.1039, PosLoss: 0.0478, NegLoss: 0.0560
+2025-10-07 23:56:50 - Epoch 8, Batch 140 - Loss: 0.1133, PosLoss: 0.0587, NegLoss: 0.0547
+2025-10-07 23:56:53 - Epoch 8, Batch 150 - Loss: 0.0820, PosLoss: 0.0258, NegLoss: 0.0562
+2025-10-07 23:56:55 - Epoch 8, Batch 160 - Loss: 0.1090, PosLoss: 0.0520, NegLoss: 0.0570
+2025-10-07 23:56:57 - Epoch 8, Batch 170 - Loss: 0.1246, PosLoss: 0.0605, NegLoss: 0.0641
+2025-10-07 23:56:59 - Epoch 8, Batch 180 - Loss: 0.1142, PosLoss: 0.0547, NegLoss: 0.0595
+2025-10-07 23:57:42 - Epoch 8 | Loss: 0.1068 | Val MRR: 0.3186 | HITS@10: 0.4210 | HITS@50: 0.5253
+2025-10-07 23:57:42 - Model improved, current best validation MRR: 0.3186, model saved to: best_model_seed_42.pth
+2025-10-07 23:57:42 - Epoch 9, Batch 0 - Loss: 0.0887, PosLoss: 0.0346, NegLoss: 0.0541
+2025-10-07 23:57:44 - Epoch 9, Batch 10 - Loss: 0.0868, PosLoss: 0.0457, NegLoss: 0.0411
+2025-10-07 23:57:46 - Epoch 9, Batch 20 - Loss: 0.0811, PosLoss: 0.0289, NegLoss: 0.0523
+2025-10-07 23:57:48 - Epoch 9, Batch 30 - Loss: 0.0776, PosLoss: 0.0205, NegLoss: 0.0570
+2025-10-07 23:57:51 - Epoch 9, Batch 40 - Loss: 0.0819, PosLoss: 0.0334, NegLoss: 0.0485
+2025-10-07 23:57:53 - Epoch 9, Batch 50 - Loss: 0.0691, PosLoss: 0.0179, NegLoss: 0.0512
+2025-10-07 23:57:55 - Epoch 9, Batch 60 - Loss: 0.0756, PosLoss: 0.0388, NegLoss: 0.0368
+2025-10-07 23:57:57 - Epoch 9, Batch 70 - Loss: 0.1017, PosLoss: 0.0609, NegLoss: 0.0408
+2025-10-07 23:57:59 - Epoch 9, Batch 80 - Loss: 0.0912, PosLoss: 0.0417, NegLoss: 0.0495
+2025-10-07 23:58:01 - Epoch 9, Batch 90 - Loss: 0.0734, PosLoss: 0.0308, NegLoss: 0.0426
+2025-10-07 23:58:04 - Epoch 9, Batch 100 - Loss: 0.0656, PosLoss: 0.0245, NegLoss: 0.0410
+2025-10-07 23:58:06 - Epoch 9, Batch 110 - Loss: 0.0675, PosLoss: 0.0335, NegLoss: 0.0340
+2025-10-07 23:58:08 - Epoch 9, Batch 120 - Loss: 0.0856, PosLoss: 0.0413, NegLoss: 0.0443
+2025-10-07 23:58:10 - Epoch 9, Batch 130 - Loss: 0.0746, PosLoss: 0.0249, NegLoss: 0.0497
+2025-10-07 23:58:12 - Epoch 9, Batch 140 - Loss: 0.0820, PosLoss: 0.0353, NegLoss: 0.0467
+2025-10-07 23:58:14 - Epoch 9, Batch 150 - Loss: 0.0824, PosLoss: 0.0434, NegLoss: 0.0391
+2025-10-07 23:58:17 - Epoch 9, Batch 160 - Loss: 0.0917, PosLoss: 0.0401, NegLoss: 0.0516
+2025-10-07 23:58:19 - Epoch 9, Batch 170 - Loss: 0.0709, PosLoss: 0.0330, NegLoss: 0.0378
+2025-10-07 23:58:21 - Epoch 9, Batch 180 - Loss: 0.0829, PosLoss: 0.0403, NegLoss: 0.0426
+2025-10-07 23:59:03 - Epoch 9 | Loss: 0.0804 | Val MRR: 0.3635 | HITS@10: 0.4578 | HITS@50: 0.5323
+2025-10-07 23:59:03 - Model improved, current best validation MRR: 0.3635, model saved to: best_model_seed_42.pth
+2025-10-07 23:59:03 - Epoch 10, Batch 0 - Loss: 0.0681, PosLoss: 0.0332, NegLoss: 0.0349
+2025-10-07 23:59:05 - Epoch 10, Batch 10 - Loss: 0.0806, PosLoss: 0.0495, NegLoss: 0.0311
+2025-10-07 23:59:08 - Epoch 10, Batch 20 - Loss: 0.0775, PosLoss: 0.0357, NegLoss: 0.0418
+2025-10-07 23:59:10 - Epoch 10, Batch 30 - Loss: 0.0797, PosLoss: 0.0447, NegLoss: 0.0351
+2025-10-07 23:59:12 - Epoch 10, Batch 40 - Loss: 0.0753, PosLoss: 0.0377, NegLoss: 0.0376
+2025-10-07 23:59:14 - Epoch 10, Batch 50 - Loss: 0.0641, PosLoss: 0.0240, NegLoss: 0.0401
+2025-10-07 23:59:16 - Epoch 10, Batch 60 - Loss: 0.0749, PosLoss: 0.0411, NegLoss: 0.0338
+2025-10-07 23:59:19 - Epoch 10, Batch 70 - Loss: 0.0592, PosLoss: 0.0237, NegLoss: 0.0355
+2025-10-07 23:59:21 - Epoch 10, Batch 80 - Loss: 0.0730, PosLoss: 0.0405, NegLoss: 0.0325
+2025-10-07 23:59:23 - Epoch 10, Batch 90 - Loss: 0.0780, PosLoss: 0.0481, NegLoss: 0.0299
+2025-10-07 23:59:25 - Epoch 10, Batch 100 - Loss: 0.0544, PosLoss: 0.0224, NegLoss: 0.0319
+2025-10-07 23:59:28 - Epoch 10, Batch 110 - Loss: 0.0519, PosLoss: 0.0242, NegLoss: 0.0277
+2025-10-07 23:59:30 - Epoch 10, Batch 120 - Loss: 0.0543, PosLoss: 0.0272, NegLoss: 0.0271
+2025-10-07 23:59:32 - Epoch 10, Batch 130 - Loss: 0.0509, PosLoss: 0.0183, NegLoss: 0.0326
+2025-10-07 23:59:34 - Epoch 10, Batch 140 - Loss: 0.0561, PosLoss: 0.0293, NegLoss: 0.0268
+2025-10-07 23:59:37 - Epoch 10, Batch 150 - Loss: 0.0618, PosLoss: 0.0334, NegLoss: 0.0285
+2025-10-07 23:59:39 - Epoch 10, Batch 160 - Loss: 0.0515, PosLoss: 0.0249, NegLoss: 0.0265
+2025-10-07 23:59:41 - Epoch 10, Batch 170 - Loss: 0.0548, PosLoss: 0.0265, NegLoss: 0.0283
+2025-10-07 23:59:44 - Epoch 10, Batch 180 - Loss: 0.0541, PosLoss: 0.0246, NegLoss: 0.0295
+2025-10-08 00:00:26 - Epoch 10 | Loss: 0.0593 | Val MRR: 0.4002 | HITS@10: 0.4857 | HITS@50: 0.5435
+2025-10-08 00:00:26 - Model improved, current best validation MRR: 0.4002, model saved to: best_model_seed_42.pth
+2025-10-08 00:00:27 - Epoch 11, Batch 0 - Loss: 0.0382, PosLoss: 0.0052, NegLoss: 0.0331
+2025-10-08 00:00:29 - Epoch 11, Batch 10 - Loss: 0.0421, PosLoss: 0.0236, NegLoss: 0.0186
+2025-10-08 00:00:31 - Epoch 11, Batch 20 - Loss: 0.0485, PosLoss: 0.0154, NegLoss: 0.0331
+2025-10-08 00:00:34 - Epoch 11, Batch 30 - Loss: 0.0452, PosLoss: 0.0177, NegLoss: 0.0275
+2025-10-08 00:00:36 - Epoch 11, Batch 40 - Loss: 0.0368, PosLoss: 0.0136, NegLoss: 0.0232
+2025-10-08 00:00:39 - Epoch 11, Batch 50 - Loss: 0.0749, PosLoss: 0.0431, NegLoss: 0.0319
+2025-10-08 00:00:41 - Epoch 11, Batch 60 - Loss: 0.0426, PosLoss: 0.0166, NegLoss: 0.0261
+2025-10-08 00:00:43 - Epoch 11, Batch 70 - Loss: 0.0496, PosLoss: 0.0272, NegLoss: 0.0223
+2025-10-08 00:00:46 - Epoch 11, Batch 80 - Loss: 0.0409, PosLoss: 0.0109, NegLoss: 0.0300
+2025-10-08 00:00:48 - Epoch 11, Batch 90 - Loss: 0.0361, PosLoss: 0.0112, NegLoss: 0.0248
+2025-10-08 00:00:51 - Epoch 11, Batch 100 - Loss: 0.0345, PosLoss: 0.0159, NegLoss: 0.0185
+2025-10-08 00:00:53 - Epoch 11, Batch 110 - Loss: 0.0386, PosLoss: 0.0219, NegLoss: 0.0167
+2025-10-08 00:00:56 - Epoch 11, Batch 120 - Loss: 0.0362, PosLoss: 0.0084, NegLoss: 0.0279
+2025-10-08 00:00:59 - Epoch 11, Batch 130 - Loss: 0.0376, PosLoss: 0.0124, NegLoss: 0.0253
+2025-10-08 00:01:02 - Epoch 11, Batch 140 - Loss: 0.0393, PosLoss: 0.0182, NegLoss: 0.0211
+2025-10-08 00:01:04 - Epoch 11, Batch 150 - Loss: 0.0373, PosLoss: 0.0137, NegLoss: 0.0236
+2025-10-08 00:01:07 - Epoch 11, Batch 160 - Loss: 0.0395, PosLoss: 0.0196, NegLoss: 0.0198
+2025-10-08 00:01:10 - Epoch 11, Batch 170 - Loss: 0.0568, PosLoss: 0.0256, NegLoss: 0.0312
+2025-10-08 00:01:13 - Epoch 11, Batch 180 - Loss: 0.0394, PosLoss: 0.0216, NegLoss: 0.0178
+2025-10-08 00:01:55 - Epoch 11 | Loss: 0.0444 | Val MRR: 0.4226 | HITS@10: 0.4951 | HITS@50: 0.5444
+2025-10-08 00:01:55 - Model improved, current best validation MRR: 0.4226, model saved to: best_model_seed_42.pth
+2025-10-08 00:01:56 - Epoch 12, Batch 0 - Loss: 0.0218, PosLoss: 0.0034, NegLoss: 0.0184
+2025-10-08 00:01:59 - Epoch 12, Batch 10 - Loss: 0.0413, PosLoss: 0.0254, NegLoss: 0.0159
+2025-10-08 00:02:02 - Epoch 12, Batch 20 - Loss: 0.0355, PosLoss: 0.0159, NegLoss: 0.0196
+2025-10-08 00:02:05 - Epoch 12, Batch 30 - Loss: 0.0268, PosLoss: 0.0065, NegLoss: 0.0203
+2025-10-08 00:02:08 - Epoch 12, Batch 40 - Loss: 0.0292, PosLoss: 0.0111, NegLoss: 0.0182
+2025-10-08 00:02:11 - Epoch 12, Batch 50 - Loss: 0.0286, PosLoss: 0.0124, NegLoss: 0.0162
+2025-10-08 00:02:15 - Epoch 12, Batch 60 - Loss: 0.0396, PosLoss: 0.0183, NegLoss: 0.0213
+2025-10-08 00:02:18 - Epoch 12, Batch 70 - Loss: 0.0549, PosLoss: 0.0354, NegLoss: 0.0196
+2025-10-08 00:02:21 - Epoch 12, Batch 80 - Loss: 0.0309, PosLoss: 0.0061, NegLoss: 0.0248
+2025-10-08 00:02:24 - Epoch 12, Batch 90 - Loss: 0.0243, PosLoss: 0.0081, NegLoss: 0.0163
+2025-10-08 00:02:28 - Epoch 12, Batch 100 - Loss: 0.0325, PosLoss: 0.0129, NegLoss: 0.0196
+2025-10-08 00:02:31 - Epoch 12, Batch 110 - Loss: 0.0367, PosLoss: 0.0150, NegLoss: 0.0217
+2025-10-08 00:02:34 - Epoch 12, Batch 120 - Loss: 0.0339, PosLoss: 0.0177, NegLoss: 0.0162
+2025-10-08 00:02:38 - Epoch 12, Batch 130 - Loss: 0.0298, PosLoss: 0.0119, NegLoss: 0.0179
+2025-10-08 00:02:41 - Epoch 12, Batch 140 - Loss: 0.0513, PosLoss: 0.0338, NegLoss: 0.0174
+2025-10-08 00:02:44 - Epoch 12, Batch 150 - Loss: 0.0350, PosLoss: 0.0158, NegLoss: 0.0192
+2025-10-08 00:02:48 - Epoch 12, Batch 160 - Loss: 0.0508, PosLoss: 0.0341, NegLoss: 0.0168
+2025-10-08 00:02:52 - Epoch 12, Batch 170 - Loss: 0.0308, PosLoss: 0.0181, NegLoss: 0.0127
+2025-10-08 00:02:55 - Epoch 12, Batch 180 - Loss: 0.0251, PosLoss: 0.0098, NegLoss: 0.0153
+2025-10-08 00:03:39 - Epoch 12 | Loss: 0.0338 | Val MRR: 0.4328 | HITS@10: 0.4864 | HITS@50: 0.5257
+2025-10-08 00:03:39 - Model improved, current best validation MRR: 0.4328, model saved to: best_model_seed_42.pth
+2025-10-08 00:03:39 - Epoch 13, Batch 0 - Loss: 0.0158, PosLoss: 0.0036, NegLoss: 0.0122
+2025-10-08 00:03:43 - Epoch 13, Batch 10 - Loss: 0.0225, PosLoss: 0.0134, NegLoss: 0.0091
+2025-10-08 00:03:46 - Epoch 13, Batch 20 - Loss: 0.0220, PosLoss: 0.0093, NegLoss: 0.0127
+2025-10-08 00:03:50 - Epoch 13, Batch 30 - Loss: 0.0199, PosLoss: 0.0066, NegLoss: 0.0133
+2025-10-08 00:03:54 - Epoch 13, Batch 40 - Loss: 0.0385, PosLoss: 0.0259, NegLoss: 0.0126
+2025-10-08 00:03:58 - Epoch 13, Batch 50 - Loss: 0.0334, PosLoss: 0.0173, NegLoss: 0.0162
+2025-10-08 00:04:01 - Epoch 13, Batch 60 - Loss: 0.0229, PosLoss: 0.0081, NegLoss: 0.0148
+2025-10-08 00:04:05 - Epoch 13, Batch 70 - Loss: 0.0270, PosLoss: 0.0134, NegLoss: 0.0136
+2025-10-08 00:04:09 - Epoch 13, Batch 80 - Loss: 0.0313, PosLoss: 0.0174, NegLoss: 0.0139
+2025-10-08 00:04:13 - Epoch 13, Batch 90 - Loss: 0.0225, PosLoss: 0.0090, NegLoss: 0.0134
+2025-10-08 00:04:17 - Epoch 13, Batch 100 - Loss: 0.0328, PosLoss: 0.0172, NegLoss: 0.0156
+2025-10-08 00:04:21 - Epoch 13, Batch 110 - Loss: 0.0192, PosLoss: 0.0061, NegLoss: 0.0131
+2025-10-08 00:04:25 - Epoch 13, Batch 120 - Loss: 0.0364, PosLoss: 0.0211, NegLoss: 0.0153
+2025-10-08 00:04:29 - Epoch 13, Batch 130 - Loss: 0.0225, PosLoss: 0.0082, NegLoss: 0.0143
+2025-10-08 00:04:34 - Epoch 13, Batch 140 - Loss: 0.0210, PosLoss: 0.0098, NegLoss: 0.0112
+2025-10-08 00:04:39 - Epoch 13, Batch 150 - Loss: 0.0362, PosLoss: 0.0265, NegLoss: 0.0096
+2025-10-08 00:04:44 - Epoch 13, Batch 160 - Loss: 0.0203, PosLoss: 0.0066, NegLoss: 0.0137
+2025-10-08 00:04:49 - Epoch 13, Batch 170 - Loss: 0.0195, PosLoss: 0.0054, NegLoss: 0.0140
+2025-10-08 00:04:54 - Epoch 13, Batch 180 - Loss: 0.0272, PosLoss: 0.0151, NegLoss: 0.0122
+2025-10-08 00:06:00 - Epoch 13 | Loss: 0.0258 | Val MRR: 0.4382 | HITS@10: 0.4790 | HITS@50: 0.5171
+2025-10-08 00:06:00 - Model improved, current best validation MRR: 0.4382, model saved to: best_model_seed_42.pth
+2025-10-08 00:06:00 - Epoch 14, Batch 0 - Loss: 0.0105, PosLoss: 0.0015, NegLoss: 0.0090
+2025-10-08 00:06:08 - Epoch 14, Batch 10 - Loss: 0.0208, PosLoss: 0.0074, NegLoss: 0.0133
+2025-10-08 00:06:15 - Epoch 14, Batch 20 - Loss: 0.0199, PosLoss: 0.0079, NegLoss: 0.0119
+2025-10-08 00:06:22 - Epoch 14, Batch 30 - Loss: 0.0232, PosLoss: 0.0122, NegLoss: 0.0109
+2025-10-08 00:06:29 - Epoch 14, Batch 40 - Loss: 0.0222, PosLoss: 0.0116, NegLoss: 0.0106
+2025-10-08 00:06:37 - Epoch 14, Batch 50 - Loss: 0.0352, PosLoss: 0.0229, NegLoss: 0.0123
+2025-10-08 00:06:46 - Epoch 14, Batch 60 - Loss: 0.0199, PosLoss: 0.0100, NegLoss: 0.0099
+2025-10-08 00:06:54 - Epoch 14, Batch 70 - Loss: 0.0292, PosLoss: 0.0116, NegLoss: 0.0176
+2025-10-08 00:07:03 - Epoch 14, Batch 80 - Loss: 0.0173, PosLoss: 0.0085, NegLoss: 0.0088
+2025-10-08 00:07:12 - Epoch 14, Batch 90 - Loss: 0.0166, PosLoss: 0.0073, NegLoss: 0.0093
+2025-10-08 00:07:21 - Epoch 14, Batch 100 - Loss: 0.0111, PosLoss: 0.0038, NegLoss: 0.0073
+2025-10-08 00:07:31 - Epoch 14, Batch 110 - Loss: 0.0269, PosLoss: 0.0162, NegLoss: 0.0107
+2025-10-08 00:07:40 - Epoch 14, Batch 120 - Loss: 0.0159, PosLoss: 0.0056, NegLoss: 0.0103
+2025-10-08 00:07:51 - Epoch 14, Batch 130 - Loss: 0.0260, PosLoss: 0.0138, NegLoss: 0.0122
+2025-10-08 00:08:01 - Epoch 14, Batch 140 - Loss: 0.0220, PosLoss: 0.0161, NegLoss: 0.0059
+2025-10-08 00:08:12 - Epoch 14, Batch 150 - Loss: 0.0468, PosLoss: 0.0070, NegLoss: 0.0398
+2025-10-08 00:08:22 - Epoch 14, Batch 160 - Loss: 0.0115, PosLoss: 0.0058, NegLoss: 0.0057
+2025-10-08 00:08:33 - Epoch 14, Batch 170 - Loss: 0.0183, PosLoss: 0.0065, NegLoss: 0.0117
+2025-10-08 00:08:43 - Epoch 14, Batch 180 - Loss: 0.0112, PosLoss: 0.0025, NegLoss: 0.0087
+2025-10-08 00:10:14 - Epoch 14 | Loss: 0.0203 | Val MRR: 0.4342 | HITS@10: 0.4646 | HITS@50: 0.5001
+2025-10-08 00:10:15 - Epoch 15, Batch 0 - Loss: 0.0101, PosLoss: 0.0028, NegLoss: 0.0073
+2025-10-08 00:10:26 - Epoch 15, Batch 10 - Loss: 0.0151, PosLoss: 0.0083, NegLoss: 0.0068
+2025-10-08 00:10:37 - Epoch 15, Batch 20 - Loss: 0.0261, PosLoss: 0.0123, NegLoss: 0.0138
+2025-10-08 00:10:49 - Epoch 15, Batch 30 - Loss: 0.0196, PosLoss: 0.0074, NegLoss: 0.0122
+2025-10-08 00:11:01 - Epoch 15, Batch 40 - Loss: 0.0127, PosLoss: 0.0042, NegLoss: 0.0085
+2025-10-08 00:11:13 - Epoch 15, Batch 50 - Loss: 0.0178, PosLoss: 0.0104, NegLoss: 0.0074
+2025-10-08 00:11:25 - Epoch 15, Batch 60 - Loss: 0.0172, PosLoss: 0.0054, NegLoss: 0.0118
+2025-10-08 00:11:32 - Epoch 15, Batch 70 - Loss: 0.0143, PosLoss: 0.0063, NegLoss: 0.0080
+2025-10-08 00:11:45 - Epoch 15, Batch 80 - Loss: 0.0154, PosLoss: 0.0053, NegLoss: 0.0101
+2025-10-08 00:11:59 - Epoch 15, Batch 90 - Loss: 0.0160, PosLoss: 0.0075, NegLoss: 0.0085
+2025-10-08 00:12:12 - Epoch 15, Batch 100 - Loss: 0.0121, PosLoss: 0.0041, NegLoss: 0.0080
+2025-10-08 00:12:22 - Epoch 15, Batch 110 - Loss: 0.0223, PosLoss: 0.0134, NegLoss: 0.0089
+2025-10-08 00:12:30 - Epoch 15, Batch 120 - Loss: 0.0110, PosLoss: 0.0017, NegLoss: 0.0093
+2025-10-08 00:12:38 - Epoch 15, Batch 130 - Loss: 0.0284, PosLoss: 0.0218, NegLoss: 0.0066
+2025-10-08 00:12:46 - Epoch 15, Batch 140 - Loss: 0.0193, PosLoss: 0.0077, NegLoss: 0.0116
+2025-10-08 00:12:54 - Epoch 15, Batch 150 - Loss: 0.0138, PosLoss: 0.0054, NegLoss: 0.0084
+2025-10-08 00:13:02 - Epoch 15, Batch 160 - Loss: 0.0165, PosLoss: 0.0067, NegLoss: 0.0098
+2025-10-08 00:13:12 - Epoch 15, Batch 170 - Loss: 0.0114, PosLoss: 0.0043, NegLoss: 0.0071
+2025-10-08 00:13:21 - Epoch 15, Batch 180 - Loss: 0.0193, PosLoss: 0.0127, NegLoss: 0.0066
+2025-10-08 00:14:16 - Epoch 15 | Loss: 0.0160 | Val MRR: 0.4311 | HITS@10: 0.4503 | HITS@50: 0.4880
+2025-10-08 00:14:17 - Epoch 16, Batch 0 - Loss: 0.0080, PosLoss: 0.0008, NegLoss: 0.0072
+2025-10-08 00:14:31 - Epoch 16, Batch 10 - Loss: 0.0160, PosLoss: 0.0098, NegLoss: 0.0061
+2025-10-08 00:14:46 - Epoch 16, Batch 20 - Loss: 0.0151, PosLoss: 0.0020, NegLoss: 0.0131
+2025-10-08 00:15:01 - Epoch 16, Batch 30 - Loss: 0.0109, PosLoss: 0.0063, NegLoss: 0.0046
+2025-10-08 00:15:15 - Epoch 16, Batch 40 - Loss: 0.0182, PosLoss: 0.0052, NegLoss: 0.0130
+2025-10-08 00:15:30 - Epoch 16, Batch 50 - Loss: 0.0140, PosLoss: 0.0087, NegLoss: 0.0053
+2025-10-08 00:15:44 - Epoch 16, Batch 60 - Loss: 0.0101, PosLoss: 0.0028, NegLoss: 0.0073
+2025-10-08 00:15:59 - Epoch 16, Batch 70 - Loss: 0.0134, PosLoss: 0.0050, NegLoss: 0.0084
+2025-10-08 00:16:14 - Epoch 16, Batch 80 - Loss: 0.0098, PosLoss: 0.0023, NegLoss: 0.0074
+2025-10-08 00:16:30 - Epoch 16, Batch 90 - Loss: 0.0218, PosLoss: 0.0157, NegLoss: 0.0061
+2025-10-08 00:16:47 - Epoch 16, Batch 100 - Loss: 0.0234, PosLoss: 0.0105, NegLoss: 0.0129
+2025-10-08 00:17:04 - Epoch 16, Batch 110 - Loss: 0.0127, PosLoss: 0.0026, NegLoss: 0.0102
+2025-10-08 00:17:17 - Epoch 16, Batch 120 - Loss: 0.0101, PosLoss: 0.0039, NegLoss: 0.0062
+2025-10-08 00:17:27 - Epoch 16, Batch 130 - Loss: 0.0088, PosLoss: 0.0047, NegLoss: 0.0041
+2025-10-08 00:17:37 - Epoch 16, Batch 140 - Loss: 0.0069, PosLoss: 0.0023, NegLoss: 0.0047
+2025-10-08 00:17:48 - Epoch 16, Batch 150 - Loss: 0.0100, PosLoss: 0.0028, NegLoss: 0.0072
+2025-10-08 00:17:59 - Epoch 16, Batch 160 - Loss: 0.0124, PosLoss: 0.0045, NegLoss: 0.0078
+2025-10-08 00:18:11 - Epoch 16, Batch 170 - Loss: 0.0258, PosLoss: 0.0100, NegLoss: 0.0158
+2025-10-08 00:18:24 - Epoch 16, Batch 180 - Loss: 0.0139, PosLoss: 0.0058, NegLoss: 0.0081
+2025-10-08 00:19:14 - Epoch 16 | Loss: 0.0131 | Val MRR: 0.4267 | HITS@10: 0.4404 | HITS@50: 0.4708
+2025-10-08 00:19:14 - Validation MRR not improved for 3 consecutive epochs, stopping training.
+2025-10-08 00:19:57 - 
+=== FINAL TEST RESULTS (Seed: 42) ===
+2025-10-08 00:19:57 - Test MRR: 0.4774
+2025-10-08 00:19:57 - Test HITS@10: 0.5134
+2025-10-08 00:19:57 - Test HITS@20: 0.5256
+2025-10-08 00:19:57 - Test HITS@50: 0.5560
+2025-10-08 00:19:57 - PR-AUC: 0.2660
+2025-10-08 00:19:57 - Total Runtime: 1952.54 seconds
+2025-10-08 00:19:57 - Peak Memory Usage: 0.89 GB
+2025-10-08 00:19:57 - 
+Top-K Precision:
+2025-10-08 00:19:57 - P@1: 0.4464
+2025-10-08 00:19:57 - P@5: 0.5058
+2025-10-08 00:19:57 - P@10: 0.5134
+2025-10-08 00:19:57 - P@20: 0.5256
+2025-10-08 00:19:57 - P@50: 0.5560
+2025-10-08 00:19:57 - P@100: 0.5943
+2025-10-08 00:19:57 - 
+Top-K Recall:
+2025-10-08 00:19:57 - R@1: 0.4464
+2025-10-08 00:19:57 - R@5: 0.5058
+2025-10-08 00:19:57 - R@10: 0.5134
+2025-10-08 00:19:57 - R@20: 0.5256
+2025-10-08 00:19:57 - R@50: 0.5560
+2025-10-08 00:19:57 - R@100: 0.5943
+2025-10-08 00:19:57 - 
+=== TPGNN FINAL SUMMARY RESULTS ===
+2025-10-08 00:19:57 - Seeds Used: [42]
+2025-10-08 00:19:57 - MRR: 0.4774 ± 0.0000
+2025-10-08 00:19:57 - HITS@10: 0.5134 ± 0.0000
+2025-10-08 00:19:57 - HITS@20: 0.5256 ± 0.0000
+2025-10-08 00:19:57 - HITS@50: 0.5560 ± 0.0000
+2025-10-08 00:19:57 - pr_auc: 0.2660 ± 0.0000
+2025-10-08 00:19:57 - 
+Top-K Precision:
+2025-10-08 00:19:57 - P@1: 0.4464 ± 0.0000
+2025-10-08 00:19:57 - P@5: 0.5058 ± 0.0000
+2025-10-08 00:19:57 - P@10: 0.5134 ± 0.0000
+2025-10-08 00:19:57 - P@20: 0.5256 ± 0.0000
+2025-10-08 00:19:57 - P@50: 0.5560 ± 0.0000
+2025-10-08 00:19:57 - P@100: 0.5943 ± 0.0000
+2025-10-08 00:19:57 - 
+Top-K Recall:
+2025-10-08 00:19:57 - R@1: 0.4464 ± 0.0000
+2025-10-08 00:19:57 - R@5: 0.5058 ± 0.0000
+2025-10-08 00:19:57 - R@10: 0.5134 ± 0.0000
+2025-10-08 00:19:57 - R@20: 0.5256 ± 0.0000
+2025-10-08 00:19:57 - R@50: 0.5560 ± 0.0000
+2025-10-08 00:19:57 - R@100: 0.5943 ± 0.0000
+2025-10-08 00:19:57 - 
+Average Runtime: 1952.54 seconds
+2025-10-08 00:19:57 - Average Peak Memory Usage: 0.89 GB
+2025-10-08 00:20:09 - 
+Detailed results saved to UCI_TPGNN_results_summary.txt
+2025-10-08 00:20:09 - === TPGNN EXPERIMENT COMPLETED ===
